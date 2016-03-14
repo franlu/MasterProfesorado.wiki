@@ -1,6 +1,6 @@
 * Registrarse en Github
 * Crear una tarea en el repositorio damw de @franlu con vuestro nombre y url a vuestra cuenta en Github
-* Crear un repositorio en Github y clonarlo en Netbeans
+* Crear un repositorio en Github y clonarlo en Netbeans (configurar datos usuario)
 * Aplicación que se conecte a la db dawn en 
 * Diseño del modelo de datos (tablas, atributos, claves primarias, claves externas)
     - Subir imagen a github
