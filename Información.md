@@ -8,4 +8,4 @@
 # Evaluación
 * 25% Asistencia, puntualidad, y Actitud.
 * 25% Realiazación de actividades en clase
-* 50% Prueba final
+* 50% Prueba final (se entrega a través de Github)
